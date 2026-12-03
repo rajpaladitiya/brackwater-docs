@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Getting started | Brackwater developer docs</title>
+  <link rel="stylesheet" href="/assets/docs.css">
+</head>
+<body>
+  <aside>
+    <a class="logo" href="/">Brackwater docs</a>
+    <small>Guides</small>
+    <a href="/getting-started.html">Getting started</a>
+    <a href="/api.html">API reference</a>
+    <small>Elsewhere</small>
+    <a href="https://www.brackwater-test.dedyn.io/">Main site</a>
+    <a href="https://status.brackwater-test.dedyn.io/">Service status</a>
+  </aside>
+  <main>
+    <h1>Getting started</h1>
+    <h2>1. Get an API key</h2>
+    <p>Your account owner creates keys in the customer portal under <em>Settings, Integrations</em>. Keys are scoped to one depot group.</p>
+    <h2>2. Pick your region</h2>
+    <table>
+      <tr><th>Region</th><th>Base URL</th></tr>
+      <tr><td>Europe</td><td><code>https://api.brackwater-test.dedyn.io/eu/v2</code></td></tr>
+      <tr><td>United Kingdom</td><td><code>https://api.brackwater-test.dedyn.io/uk/v2</code></td></tr>
+    </table>
+    <h2>3. Send your first order batch</h2>
+<pre>curl -X POST https://api.brackwater-test.dedyn.io/eu/v2/orders \
+  -H "Authorization: Bearer $BRACKWATER_KEY" \
+  -H "Content-Type: application/json" \
+  -d @orders.json</pre>
+    <p>A batch may hold up to 5,000 orders. The response returns a batch id you can poll at <code>/v2/batches/{id}</code>.</p>
+    <h2>Nightly SFTP drop</h2>
+    <p>Carriers without an integration team can upload CSV files nightly. Files land in a staging area and are imported at 02:00 local time.</p>
+    <footer>Brackwater Analytics is a fictional company. This site exists only to test an authorised security assessment tool.</footer>
+  </main>
+</body>
+</html>

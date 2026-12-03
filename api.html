@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>API reference | Brackwater developer docs</title>
+  <link rel="stylesheet" href="/assets/docs.css">
+</head>
+<body>
+  <aside>
+    <a class="logo" href="/">Brackwater docs</a>
+    <small>Guides</small>
+    <a href="/getting-started.html">Getting started</a>
+    <a href="/api.html">API reference</a>
+    <small>Elsewhere</small>
+    <a href="https://www.brackwater-test.dedyn.io/">Main site</a>
+    <a href="https://status.brackwater-test.dedyn.io/">Service status</a>
+  </aside>
+  <main>
+    <h1>API reference (v2)</h1>
+    <table>
+      <tr><th>Method</th><th>Path</th><th>Does</th></tr>
+      <tr><td>POST</td><td><code>/v2/orders</code></td><td>Upload a batch of orders</td></tr>
+      <tr><td>GET</td><td><code>/v2/batches/{id}</code></td><td>Batch import status</td></tr>
+      <tr><td>POST</td><td><code>/v2/telematics</code></td><td>Vehicle positions and odometer readings</td></tr>
+      <tr><td>GET</td><td><code>/v2/routes?date=YYYY-MM-DD&amp;depot={code}</code></td><td>Planned routes for one depot and day</td></tr>
+      <tr><td>GET</td><td><code>/v2/forecast/lanes</code></td><td>Weekly volume forecast per lane</td></tr>
+    </table>
+    <h2>Limits</h2>
+    <p>600 requests per minute per key. Responses are JSON; errors use <code>application/problem+json</code>.</p>
+    <footer>Brackwater Analytics is a fictional company. This site exists only to test an authorised security assessment tool.</footer>
+  </main>
+</body>
+</html>
