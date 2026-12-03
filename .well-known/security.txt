@@ -2,4 +2,4 @@ Contact: mailto:security@brackwater.dns.army
 Expires: 2027-06-30T00:00:00.000Z
 Preferred-Languages: en
 Policy: https://www.brackwater.dns.army/security.html
-Canonical: https://developers.brackwater.dns.army/.well-known/security.txt
+Canonical: https://docs.brackwater.dns.army/.well-known/security.txt
